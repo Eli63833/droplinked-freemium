@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get started with droplinked Freemium</title>
+  <meta name="description" content="Spin up AI-powered creator storefronts, boost AI discoverability, and sync Shopify in minutes with droplinked Freemium." />
+  <link rel="canonical" href="https://example.com/droplinked-freemium" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Get started with droplinked Freemium" />
+  <meta property="og:description" content="AI discoverability, creator storefronts, and seamless Shopify sync — free to start." />
+  <meta property="og:image" content="https://example.com/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts & Tailwind -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root { color-scheme: dark; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; }
+    .info-card { background-color: #1f2937; border-radius: .75rem; box-shadow: 0 8px 24px rgba(0,0,0,.25); border: 1px solid #374151; }
+    .info-card:hover { border-color: #14b8a6; transform: translateY(-2px); transition: border-color .2s ease, transform .2s ease; }
+    .chart-container { position: relative; width: 100%; max-width: 560px; margin-inline: auto; height: 340px; }
+    @media (min-width: 768px){ .chart-container{ height: 380px; }}
+    .step-icon { font-size: 1.25rem; color: #14b8a6; margin-right: .75rem; line-height: 1; }
+    .benefit-icon { font-size: 2rem; color: #14b8a6; margin-bottom: .75rem; }
+    .gemini-feature-card { background: linear-gradient(145deg, #1f2937, #2b3648); border-left: 4px solid #14b8a6; }
+    /* Focus styles */
+    :where(a, button) { outline: none; }
+    :where(a:focus-visible, button:focus-visible) { outline: 2px solid #14b8a6; outline-offset: 2px; border-radius: .5rem; }
+    /* Motion reduce */
+    @media (prefers-reduced-motion: reduce){ *{ animation: none!important; transition: none!important; } }
+  </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:bg-teal-600 focus:text-white focus:px-3 focus:py-2 focus:rounded-lg">Skip to content</a>
+
+  <div class="container mx-auto px-4 py-10 max-w-5xl" id="main">
+    <header class="text-center mb-12">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Get started with <span class="text-teal-500">droplinked</span> Freemium</h1>
+      <p class="text-lg md:text-xl text-gray-400">Unlock strategic growth. Connect AI discoverability and creator tools to your Shopify store — fast.</p>
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="mb-12" aria-labelledby="features-title">
+      <h2 id="features-title" class="text-3xl font-semibold text-white mb-6 text-center">What's included in Freemium?</h2>
+      <p class="text-center text-gray-400 mb-8">Get the essentials that showcase what droplinked can do for AI visibility and partner commerce.</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <article class="info-card text-center p-6" aria-label="Basic AI Discoverability">
+          <div class="benefit-icon" aria-hidden>💡</div>
+          <h3 class="text-xl font-semibold text-teal-500 mb-2">Basic AI discoverability</h3>
+          <p class="text-gray-300">Improve visibility in AI answers across your target regions so assistants surface your brand when it counts.</p>
+        </article>
+        <article class="info-card text-center p-6" aria-label="Creator Storefronts">
+          <div class="benefit-icon" aria-hidden>🛍️</div>
+          <h3 class="text-xl font-semibold text-teal-500 mb-2">Limited creator storefronts</h3>
+          <p class="text-gray-300">Empower up to <strong>3 partners</strong> with "Prompt‑to‑Storefront" AI and assisted copywriting — a serious upgrade from plain links.</p>
+        </article>
+        <article class="info-card text-center p-6" aria-label="Shopify Sync">
+          <div class="benefit-icon" aria-hidden>🔄</div>
+          <h3 class="text-xl font-semibold text-teal-500 mb-2">Seamless Shopify sync</h3>
+          <p class="text-gray-300">Plug-and-play, with real‑time inventory sync to help prevent overselling — works with your current setup.</p>
+        </article>
+      </div>
+
+      <div class="info-card mt-8 p-6">
+        <h3 class="text-2xl font-semibold text-white mb-4 text-center">Freemium feature focus</h3>
+        <div class="chart-container">
+          <canvas id="featuresChart" role="img" aria-label="Doughnut chart showing emphasis across AI discoverability, creator storefronts, and Shopify sync"></canvas>
+        </div>
+        <p class="text-center text-gray-400 mt-4">Freemium balances AI visibility, creator commerce, and smooth integration.</p>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="mb-12" aria-labelledby="benefits-title">
+      <h2 id="benefits-title" class="text-3xl font-semibold text-white mb-6 text-center">Unlock growth potential</h2>
+      <p class="text-center text-gray-400 mb-8">Move from static links to AI‑powered storefronts and integrate without the headaches.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="info-card p-6" aria-label="Boost conversion rates">
+          <h3 class="text-2xl font-semibold text-white mb-4 text-center">Boost conversion rates</h3>
+          <div class="chart-container">
+            <canvas id="conversionChart" role="img" aria-label="Bar chart comparing traditional link vs AI storefront conversion"></canvas>
+          </div>
+          <p class="text-center text-gray-400 mt-4">Curated creator storefronts reduce friction — often converting far better than plain affiliate links.</p>
+        </article>
+
+        <article class="info-card p-6" aria-label="Effortless Shopify integration">
+          <h3 class="text-2xl font-semibold text-white mb-4 text-center">Effortless Shopify integration</h3>
+          <div class="flex flex-col items-center space-y-4" aria-hidden>
+            <div class="flex items-center p-3 bg-gray-700 rounded-lg w-full justify-center"><span class="text-2xl mr-3">🛍️</span><span class="font-medium text-gray-200">Your Shopify store</span></div>
+            <div class="text-2xl text-teal-500">↓</div>
+            <div class="flex items-center p-3 bg-teal-900/50 rounded-lg w-full justify-center border border-teal-500"><span class="text-2xl mr-3">🔗</span><span class="font-medium text-teal-300">Connect via droplinked (API)</span></div>
+            <div class="text-2xl text-teal-500">↓</div>
+            <div class="flex items-center p-3 bg-gray-700 rounded-lg w-full justify-center"><span class="text-2xl mr-3">🔄</span><span class="font-medium text-gray-200">Real‑time sync activated</span></div>
+          </div>
+          <p class="text-center text-gray-400 mt-4">Secure API connection in minutes. Inventory syncs automatically — no complex setup.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Getting started -->
+    <section id="getting-started" class="mb-12" aria-labelledby="getting-title">
+      <h2 id="getting-title" class="text-3xl font-semibold text-white mb-6 text-center">Get started in ~10 minutes</h2>
+      <p class="text-center text-gray-400 mb-8">Quick activation for your Freemium account.</p>
+
+      <ol class="info-card p-6 space-y-4" aria-label="Onboarding steps">
+        <li class="flex items-start">
+          <span class="step-icon" aria-hidden>1️⃣</span>
+          <div>
+            <h3 class="font-semibold text-lg text-teal-500">Register your account</h3>
+            <p class="text-gray-300">Use your unique sign‑up link to create your complimentary Freemium account.</p>
+            <p class="text-sm mt-1">Link: <a href="#" class="text-teal-400 underline">Insert Freemium sign‑up link</a></p>
+          </div>
+        </li>
+        <li class="flex items-start">
+          <span class="step-icon" aria-hidden>2️⃣</span>
+          <div>
+            <h3 class="font-semibold text-lg text-teal-500">Connect your Shopify store</h3>
+            <p class="text-gray-300">Follow on‑screen prompts to securely link your store via API (read‑only access).</p>
+          </div>
+        </li>
+        <li class="flex items-start">
+          <span class="step-icon" aria-hidden>3️⃣</span>
+          <div>
+            <h3 class="font-semibold text-lg text-teal-500">Basic configuration</h3>
+            <p class="text-gray-300">Set target regions and add brand elements like your logo and colors.</p>
+          </div>
+        </li>
+        <li class="flex items-start">
+          <span class="step-icon" aria-hidden>4️⃣</span>
+          <div>
+            <h3 class="font-semibold text-lg text-teal-500">Start exploring</h3>
+            <p class="text-gray-300">Create your first AI storefront or invite a test affiliate partner.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- AI tools (label adjusted to avoid trademark confusion) -->
+    <section id="ai-tools" class="mb-12" aria-labelledby="ai-tools-title">
+      <h2 id="ai-tools-title" class="text-3xl font-semibold text-white mb-6 text-center">✨ AI‑powered partner tools</h2>
+      <p class="text-center text-gray-400 mb-8">Use built‑in AI helpers in droplinked to speed up partner content and campaigns.</p>
+
+      <div class="info-card gemini-feature-card p-6">
+        <h3 class="text-2xl font-semibold text-white mb-4 flex items-center"><span class="text-2xl mr-3" aria-hidden>✍️</span>AI content idea generator</h3>
+        <p class="text-gray-300 mb-4">Help affiliates break creative blocks with suggested content ideas tailored to your products.</p>
+        <button id="generateIdeasBtn" class="bg-teal-500 hover:bg-teal-400 text-white font-medium py-2 px-4 rounded transition" type="button" aria-controls="aiContentIdeasOutput" aria-expanded="false">✨ Generate content ideas (simulated)</button>
+        <div id="aiContentIdeasOutput" class="hidden mt-3 p-3 bg-gray-700 rounded-md border border-gray-600" role="region" aria-live="polite">
+          <p class="font-semibold mb-2 text-gray-200">Example ideas:</p>
+          <ul class="list-disc pl-5 text-gray-300 text-sm">
+            <li>5 quick exercises with your product during a lunch break</li>
+            <li>Interactive vs. traditional: why engagement matters for consistency</li>
+            <li>Family fitness: making exercise a game</li>
+            <li>How an interactive routine improved my core (user story)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- First steps -->
+    <section id="first-steps" class="mb-12" aria-labelledby="first-steps-title">
+      <h2 id="first-steps-title" class="text-3xl font-semibold text-white mb-6 text-center">Recommended first steps</h2>
+      <p class="text-center text-gray-400 mb-8">Quick wins to get value on day one.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <article class="info-card p-5">
+          <div class="flex items-center"><span class="step-icon" aria-hidden>🎯</span><div><h3 class="font-semibold text-lg text-teal-500">Generate an AI storefront</h3><p class="text-gray-300">Create a storefront for a hero product or a simple bundle using Prompt‑to‑Storefront.</p></div></div>
+        </article>
+        <article class="info-card p-5">
+          <div class="flex items-center"><span class="step-icon" aria-hidden>🤝</span><div><h3 class="font-semibold text-lg text-teal-500">Onboard a test affiliate</h3><p class="text-gray-300">Invite a colleague to walk through partner setup and attribution.</p></div></div>
+        </article>
+        <article class="info-card p-5">
+          <div class="flex items-center"><span class="step-icon" aria-hidden>🔍</span><div><h3 class="font-semibold text-lg text-teal-500">Review AI discoverability</h3><p class="text-gray-300">Check indexing/answer coverage across AI engines.</p></div></div>
+        </article>
+        <article class="info-card p-5">
+          <div class="flex items-center"><span class="step-icon" aria-hidden>🌍</span><div><h3 class="font-semibold text-lg text-teal-500">Verify geo‑targeting</h3><p class="text-gray-300">Confirm your priority regions are set in settings.</p></div></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section id="support" class="text-center" aria-labelledby="support-title">
+      <h2 id="support-title" class="text-3xl font-semibold text-white mb-6">Need help or ready for more?</h2>
+      <div class="info-card md:w-3/4 mx-auto p-6">
+        <h3 class="text-xl font-semibold text-teal-500 mb-3">Support resources</h3>
+        <p class="text-gray-300 mb-4">Quick tutorials to get started:</p>
+        <ul class="space-y-2 mb-6">
+          <li>🔗 <a class="text-teal-400 hover:underline" href="#">Connecting your Shopify store</a></li>
+          <li>🔗 <a class="text-teal-400 hover:underline" href="#">Generating your first AI storefront</a></li>
+        </ul>
+        <h3 class="text-xl font-semibold text-teal-500 mb-3">Explore premium features</h3>
+        <p class="text-gray-300 mb-4">Unlock unlimited storefronts, advanced analytics, and more — upgrade inside your dashboard.</p>
+        <h3 class="text-xl font-semibold text-teal-500 mb-3">Contact</h3>
+        <p class="text-gray-300">Questions? Reach out to Eli or Gavin — happy to help.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Scripts (deferred) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    // Lazy‑init charts when in view to avoid blocking first paint
+    const chartsToInit = [];
+    function initFeaturesChart(){
+      const ctx = document.getElementById('featuresChart');
+      if (!ctx) return;
+      // eslint-disable-next-line no-undef
+      new Chart(ctx, {
+        type: 'doughnut',
+        data: { labels: ['AI discoverability','Creator storefronts','Shopify sync'], datasets: [{ data: [35,45,20], backgroundColor: ['#14b8a6','#0d9488','#0f766e'], borderColor: '#1f2937', borderWidth: 3 }] },
+        options: { responsive: true, maintainAspectRatio: false, plugins:{ legend:{ position:'bottom', labels:{ color:'#e5e7eb' }}, tooltip:{ bodyColor:'#e5e7eb', titleColor:'#fff', backgroundColor:'#111827', borderColor:'#14b8a6', borderWidth:1 }}} });
+    }
+    function initConversionChart(){
+      const ctx = document.getElementById('conversionChart');
+      if (!ctx) return;
+      // eslint-disable-next-line no-undef
+      new Chart(ctx, {
+        type: 'bar',
+        data: { labels: [['Traditional','link'], ['AI storefront']], datasets: [{ label: 'Potential conversion rate lift', data: [1.5, 4.5], backgroundColor: ['#374151','#14b8a6'], borderColor: ['#374151','#14b8a6'], borderWidth: 1 }] },
+        options: { indexAxis:'y', responsive:true, maintainAspectRatio:false, scales:{ x:{ beginAtZero:true, grid:{ color:'#374151' }, ticks:{ color:'#e5e7eb', callback:(v)=> v+'%' }, title:{ display:true, text:'Conversion rate (%)', color:'#e5e7eb' }}, y:{ grid:{ color:'#374151' }, ticks:{ color:'#e5e7eb' }}}, plugins:{ legend:{ display:false }, tooltip:{ bodyColor:'#e5e7eb', titleColor:'#fff', backgroundColor:'#111827', borderColor:'#14b8a6', borderWidth:1, callbacks:{ label:(ctx)=>{ let l = ctx.dataset.label||''; if(l) l += ': '; if(ctx.parsed.x!=null) l += ctx.parsed.x+'%'; return l; }}} }});
+    }
+
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        if(e.isIntersecting){
+          const id = e.target.id;
+          if(id==='featuresChart') { initFeaturesChart(); }
+          if(id==='conversionChart') { initConversionChart(); }
+          io.unobserve(e.target);
+        }
+      })
+    }, { rootMargin: '200px 0px' });
+
+    window.addEventListener('DOMContentLoaded', ()=>{
+      const f = document.getElementById('featuresChart');
+      const c = document.getElementById('conversionChart');
+      if (f) io.observe(f);
+      if (c) io.observe(c);
+
+      const btn = document.getElementById('generateIdeasBtn');
+      const out = document.getElementById('aiContentIdeasOutput');
+      if(btn && out){
+        btn.addEventListener('click', ()=>{
+          const isHidden = out.classList.contains('hidden');
+          out.classList.toggle('hidden');
+          btn.setAttribute('aria-expanded', String(isHidden));
+          btn.textContent = isHidden ? '✨ Hide ideas' : '✨ Generate content ideas (simulated)';
+        });
+      }
+    });
+  </script>
+
+  <!-- Minimal JSON-LD (optional; adjust org data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "droplinked",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "On‑chain commerce tools for AI discoverability, creator storefronts, and affiliate automation.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</body>
+</html>
